@@ -1,0 +1,8 @@
+EVALUASI MODEL REGRESI RIDGE
+Jumlah data pemodelan: 48884
+Data latih: 39107
+Data uji: 9777
+MAE (USD): 61.97
+RMSE (USD): 189.02
+R-squared skala log: 0.4776
+R-squared harga asli: 0.1076
